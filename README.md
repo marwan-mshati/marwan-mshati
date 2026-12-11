@@ -4,7 +4,7 @@ Computer Science graduate from the **University of Prince Edward Island (UPEI), 
 
 My academic and technical background encompasses machine learning algorithm implementation, neural network development, statistical analysis, dimensionality reduction, graph algorithms, and experimental model evaluation. I also have practical experience integrating AI technologies into interactive software systems, including a Unity-based RPG featuring locally hosted large language models for dynamic NPC dialogue.
 
-I aspire to pursue graduate research in artificial intelligence and machine learning, with a particular focus on the development, evaluation, and optimization of machine learning models and intelligent computational systems.
+I intend to pursue graduate research in artificial intelligence and machine learning, with a particular focus on the development, evaluation, and optimization of machine learning models and intelligent systems.
 
 ## Selected work
 
