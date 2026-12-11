@@ -1,21 +1,24 @@
 # Marwan Mshati
 
-Computer Science graduate (BSc, Video Game Development specialisation, University of Prince Edward Island, Cairo Campus). I mostly work on **game systems and gameplay programming** (Unity C#, Unreal Engine C++) and **applied machine learning**. My graduation project combined both: an RPG whose NPC dialogue is driven by a locally hosted LLM.
+Computer Science graduate (BSc, Video Game Development specialisation, University of Prince Edward Island, Cairo Campus). My work sits where **game systems** and **applied AI** meet: gameplay and NPC AI in Unity C# and Unreal Engine C++, machine-learning models built and evaluated from first principles, and the theory underneath both. My graduation project brought these together in an RPG whose NPCs speak through a locally hosted large language model.
 
 ## Selected work
 
-| Repository | What it is | Stack |
+| Repository | Highlights | Stack |
 |---|---|---|
-| [**bloodline-rpg**](https://github.com/marwan-1246/bloodline-rpg) | My part of our five-person graduation project, a Unity RPG with LLM-driven NPC dialogue. My code covers stealth and theft AI, worker NPCs, the economy, property and merit systems, and the UI Toolkit screens. It includes screenshots, a per-file contribution analysis and the thesis results | Unity, C#, UI Toolkit, Ollama |
-| [**machine-learning-data-science**](https://github.com/marwan-1246/machine-learning-data-science) | Seven course projects: regression diagnostics, SVM vs MLP, feature selection, PCA and kernel PCA, SVM kernels vs Naive Bayes, logistic regression from scratch with NumPy, and Edmonds–Karp max flow | Python, scikit-learn, NumPy, pandas |
-| [**game-development-projects**](https://github.com/marwan-1246/game-development-projects) | Coursework gameplay code: an Unreal Engine 5 C++ action prototype (combat, navmesh AI, a pickup class hierarchy) and five Unity projects (camera systems, Shader Graph, FPS, RPG, AR image tracking) | Unreal C++, Unity C# |
-| [**palworld-mods**](https://github.com/marwan-1246/palworld-mods) | Mods for a shipped UE5 game. Runtime Lua mods (a HUD, automation, Palbox UI) with offline test harnesses, and data-driven balance overhauls produced by Node.js generators | Lua (UE4SS), JSON (PalSchema), Node.js, C++ |
-| [**lost-and-found-android**](https://github.com/marwan-1246/lost-and-found-android) | A lost-and-found Android app with Firebase auth and database, a Maps location picker, search, favourites and match notifications | Kotlin, Firebase, Google Maps |
+| [**bloodline-rpg**](https://github.com/marwan-1246/bloodline-rpg) | Graduation project (team of five): a Unity RPG with LLM-driven NPC dialogue. My systems: stealth and NPC perception, police pursuit AI, NavMesh worker-NPC state machines, the economy, property and merit systems, and UI Toolkit screens. Most commits of the team, and last author of about 45% of the team-written C# | Unity, C#, UI Toolkit, NavMesh, Ollama |
+| [**machine-learning-data-science**](https://github.com/marwan-1246/machine-learning-data-science) | Seven projects: regression diagnostics, SVM vs deep MLP, feature selection, PCA/SVD and kernel PCA, SVM kernels vs Naive Bayes, logistic regression in pure NumPy, and Edmonds–Karp maximum flow | Python, NumPy, scikit-learn, Keras, pandas |
+| [**turing-machine-visualizer**](https://github.com/marwan-1246/turing-machine-visualizer) | An animated simulator for a single-tape Turing machine that decides binary palindromes, with the formal transition function and a data-driven machine model | C#, .NET 9, Windows Forms |
+| [**game-development-projects**](https://github.com/marwan-1246/game-development-projects) | An Unreal Engine 5 C++ action prototype (melee combat, navigation-system AI, a polymorphic pickup hierarchy) and five Unity projects (camera systems, Shader Graph, FPS, action RPG, AR image tracking) | Unreal C++, Unity C#, Shader Graph, AR Foundation |
+| [**palworld-mods**](https://github.com/marwan-1246/palworld-mods) | Mods for a shipped Unreal Engine 5 game: runtime Lua mods (an information HUD, automation, Palbox UI) with offline test harnesses, and rule-based balance overhauls produced by Node.js generators | Lua (UE4SS), Node.js, JSON, C++ |
+| [**lost-and-found-android**](https://github.com/marwan-1246/lost-and-found-android) | An Android app for reporting lost and found items, with Firebase authentication and a real-time database, a Maps location picker, search, favourites and match notifications | Kotlin, Firebase, Google Maps |
 
 ## Skills
 
-- **Languages:** C#, C++, Python, Kotlin, Lua, JavaScript (Node.js), HLSL/ShaderLab
-- **Engines and tools:** Unity (URP, UI Toolkit, Shader Graph, NavMesh, AR Foundation), Unreal Engine 5 (C++ gameplay framework, Blueprints, AI navigation), Git, Android Studio
-- **Machine learning:** scikit-learn pipelines and model evaluation, PCA and kernel methods, neural networks (MLP), NumPy implementations of the basics
+- **Languages:** C#, C++, Python, Kotlin, Lua, JavaScript (Node.js)
+- **Game development:** Unity (URP, UI Toolkit, Shader Graph, NavMesh, AR Foundation), Unreal Engine 5 (C++ gameplay framework, Blueprints, navigation system), game AI (perception, state machines, pathfinding), runtime modding of a shipped UE5 game
+- **Machine learning and data science:** scikit-learn pipelines and model evaluation, neural networks (Keras), dimensionality reduction (PCA, SVD, kernel PCA), feature selection, statistical diagnostics, from-scratch NumPy implementations
+- **Computer science foundations:** automata and computability, graph algorithms and network flow, design patterns
+- **Tools:** Git, Visual Studio, JetBrains Rider, Android Studio, Jupyter
 
-Each repository's README states what was individual and what was team work.
+Team projects credit every contributor in their READMEs.
