@@ -1,6 +1,6 @@
 # Marwan Mshati
 
-Computer Science graduate (BSc, Video Game Development specialisation, University of Prince Edward Island, Cairo Campus). My work sits where **game systems** and **applied AI** meet: gameplay and NPC AI in Unity C# and Unreal Engine C++, machine-learning models built and evaluated from first principles, and the theory underneath both. My graduation project brought these together in an RPG whose NPCs speak through a locally hosted large language model.
+Computer Science graduate (BSc, Video Game Development specialization, University of Prince Edward Island, Cairo Campus) working at the intersection of **game systems** and **applied AI**. My work spans **Unity C#**, **Unreal Engine C++**, and **machine learning from first principles**, with a focus on gameplay systems, NPC behaviour, and interactive tools. My graduation project brought these areas together in an RPG where NPC dialogue is powered by a **locally hosted large language model**.
 
 ## Selected work
 
